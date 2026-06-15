@@ -1,0 +1,33 @@
+REAL WORLD DATA PROJECT REPORT
+
+1. OBJECTIVE
+
+Analyze retail sales dataset and generate insights.
+
+2. TOOLS USED
+
+Python
+Pandas
+Matplotlib
+Seaborn
+
+3. DATASET
+
+Retail Sales Dataset
+
+4. ANALYSIS
+
+- Loaded dataset
+- Checked missing values
+- Generated statistics
+- Analyzed sales and profit
+
+5. VISUALIZATIONS
+
+- Sales Distribution
+- Profit Distribution
+- Category Sales
+
+6. CONCLUSION
+
+Retail sales data was successfully analyzed and visualized using Python.
